@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+.env
+.DS_Store
+
+backend/node_modules
+backend/data
+backend/coverage
+
+.idea
+.vscode
