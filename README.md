@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2458D3,100:7C3AED&height=220&section=header&text=EventFlow&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Event%20Management%20%26%20Participant%20Registration%20System&descSize=18&descAlignY=58" alt="EventFlow Banner" />
+# EventFlow
 
 <br />
 
